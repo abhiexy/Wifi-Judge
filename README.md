@@ -78,4 +78,4 @@ Python · PySide6 (Qt) · pyqtgraph · PyInstaller · multithreading with Qt sig
 
 ## Author
 
-Dinesh
+Madini Abhishek
